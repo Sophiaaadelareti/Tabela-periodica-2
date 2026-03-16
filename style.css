@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table {
+    border-spacing: 10px;
+
+    margin-left: auto;
+    margin-right: auto;
+    
+    overflow: visible;
+}
+
+td {
+    border: solid 1px;
+    width: 5%;
+    height: 8vh;
+}
+
+td:hover {
+    transform: scale(1.25);
+}
+h3{
+    text-align: center;
+    height: 0%;
+}
+h4{
+    
+    font-weight: 300;
+    font-size: 10px;
+    line-height: 5px;
+
+    padding-bottom: 0px;
+
+    text-align: center;
+}
+span {
+    text-align: left;
+    padding: 10%;
+}
+
+h2 {
+    text-align: center;
+}
+
+.borderless {
+    border: none;
+}
+
+.NaoMetais {
+    background-color: rgb(148, 223, 148);
+}
+
+.Metaisalacalinos {
+    background-color: orange;
+}
+
+.MetaisalacalinoTERROSO {
+    background-color: yellow;
+
+}
+
+.sEMIMETAIS {
+    background-color: greenyellow;
+}
+
+.HALOGENIO {
+    background-color: brown;
+}
+
+.GNOBRE {
+    background-color: cornflowerblue;
+}
+
+.OUTROSMETAIS {
+    background-color: gray;
+}
+
+.METAISTRANS {
+    background-color: hotpink;
+}
+.Lantanideos {
+    background-color: deepskyblue;
+}
+.ACTINIDEOS {
+    background-color: indigo;
+}
+
+.legenda {
+    
+    height: auto;
+    width: 50%;
+
+}
+
+.legenda h1 {
+    font-size: 12px;
+}
+
+.legenda td {
+    aspect-ratio: 1 / 1;
+    height: auto;
+    text-align: center;
+    align-items: center;
+}
